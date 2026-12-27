@@ -1,0 +1,1 @@
+start "$env:USERPROFILE\Downloads"; start "https://github.com/new"
